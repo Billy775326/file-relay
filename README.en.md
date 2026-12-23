@@ -2,7 +2,11 @@
 
 [简体中文](README.md) | **English**
 
-File and text sharing on Cloudflare Workers / Pages. Senders receive a **six-digit pickup code**; recipients use a code, link or QR code. The admin panel manages files, upload sources, audit logs and access protection.
+Share files or text through your own Cloudflare Workers or Pages deployment. A **six-digit pickup code** lets the recipient open a share on another device.
+
+For example, upload a report and its attachments together, choose an expiry and wait for the whole batch to finish. Send the single code, link or QR code to your recipient. They can download just the report and come back for the attachments while the share is valid and pickups remain.
+
+For automated transfers, see the [script API guide](docs/script-api.md) and [OpenAPI schema](docs/openapi.json).
 
 Designed for personal and small-group use within Cloudflare Free-plan constraints. The default file limit is **9.9 GB**, with a **9.99 GB R2 bucket guard**. Neither value guarantees a zero account bill: requests, operations and other account resources also matter.
 
